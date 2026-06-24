@@ -19,6 +19,13 @@ sofia-s-blog/
 # 私有部署設定 — 家人/團隊 email 名單不推到公開 repo（保留 allowlist.example.json）
 functions/allowlist.json
 
+# Firebase 前端設定（含 Firebase web config）— 私有站本機檔，不推公開 repo
+firebase-config.js
+
+# 法務草案（含〔待確認〕佔位）與機密交接檔 — 不推公開 repo
+/legal/
+secrets/
+
 # Firebase 後端與部署/維運設定 — 不推到公開 repo。
 # 部署直接讀本機檔案（不依賴 git）；含服務帳號 email 等內部維運資訊。
 # 若日後想開源整個後端，移除以下幾行即可。
